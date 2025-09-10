@@ -1,0 +1,37 @@
+body{
+
+    background-color:black;
+    color:aliceblue;
+    
+}
+
+h1{
+
+    /* Nome da cor */
+    /* color:red; */
+
+    /* Código HEX */
+    /* color: #ff5733; */
+
+    /* RGB */
+    color:rgb(255, 251, 10);
+}
+
+
+p{
+    font-family:Arial, Helvetica, sans-serif;
+    color:yellow;
+    font: size 10px;
+    font-family:"Bitcount Prop Double";
+
+}
+
+span{
+    color:orange;
+    font-size: 20px;
+    font-weight:bold;
+    font-family:"Monoton", cursive;
+
+
+}
+
